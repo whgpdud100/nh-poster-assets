@@ -1,0 +1,1 @@
+# nh-poster-assets
